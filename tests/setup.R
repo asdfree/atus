@@ -98,7 +98,6 @@ atus_design <-
 				labels = c( "under 18" , "18 - 34" , "35 - 64" , "65 or older" ) 
 			)
 	)
-
 sum( weights( atus_design , "sampling" ) != 0 )
 
 svyby( ~ one , ~ age_category , atus_design , unwtd.count )
